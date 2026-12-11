@@ -1,240 +1,363 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style/style.css">
-    <link rel="stylesheet" href="./style/desktopStyle.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" 
-    integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" 
-    crossorigin="anonymous" referrerpolicy="no-referrer">
-
-    <title>My Portfolio</title>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Ali Shah Safdari — Full-Stack Developer</title>
+  <meta name="description" content="Ali Shah Safdari is a full-stack developer. He builds flight booking systems with Laravel, React and TypeScript, and works in a small team." />
+  <meta name="theme-color" content="#070a13" />
+  <meta property="og:title" content="Ali Shah Safdari — Full-Stack Developer" />
+  <meta property="og:description" content="Laravel, React and TypeScript. Flight booking work for Noor Al Majlis, and contact." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style/style.css" />
 </head>
 
-<body>
-    <div id="overCover">
-        <!-- nav for mobile -->
-         <header class="main-header" id="main-head">
-            <nav>
-                <div class="info">
-                    <a href="#" class="info-text">Ali Shah</a>
-                    <img src="./Image/Union.png" alt="menu-icon" class="info-image openbtn" onclick="openNav()">
-                    <ul class="menu-lists" id="mySidebar">
-                        <li class="item must-ignor1"><a href="javascript:void(0)" class="closebtn"
-                                onclick="closeNav()">×</a></li>
-                        <li class="item"><a href="#portfolio" onclick="closeNav()">Portfolio</a></li>
-                        <li class="item"><a href="#about" onclick="closeNav()">About</a></li>
-                        <li class="item"><a href="#contact" onclick="closeNav()">Contact</a></li>
-                    </ul>
-                </div>
-            </nav>
-        </header> 
-        <main>
-            <!-- About section -->
-             <section class="headlines">
-                <div class="contain">
-                    <div class="about" id="about-info">
-                        <h1 class="intro">Hi, I'm Ali Shah.<br>
-                            Welcome to<br class="must-ignor"> my page!</h1>
-                        <p>I'm an experienced full-stack web developer skilled
-                             in Ruby on Rails, React, JavaScript, and Node.js.
-                              Let's create something amazing together!</p>
-                    </div>
-                    <h3 class="connect">LET’S CONNECT</h3>
-                    <div class="social-icons">
-                        <ul>
-                            <li><a href="https://twitter.com/AlishahSafdari" target="_blank">
-                                <img src="./Image/Vector.png" alt="twitter-icon" class="img-tag">
-                            </a></li>
-                            <li><a href="https://www.linkedin.com/in/alishahsafdari" target="_blank">
-                                <img src="./Image/Linkedin icon.png" alt="linkedin-icon" class="img-tag">
-                            </a>
-                            </li>
-                            <li><a href="https://medium.com/@alishahsafdari905" target="_blank">
-                                <img src="./Image/Vector (3).png" alt="Medium-icon" class="img-tag">
-                            </a></li>
-                            <li><a href="https://github.com/AliShahSafdari" target="_blank">
-                                <img src="./Image/Vector (1).png" alt="github-icon" class="img-tag">
-                            </a></li>
-                            <li><a href="https://wellfound.com/u/alishah-safdari" target="_blank">
-                                <img src="./Image/Vector (4).png" alt="angellist-icon" class="img-tag">
-                            </a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </section> 
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-            <section class="wraper" id="portfolio">
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ali Shah Safdari, back to top">
+        <span class="brand-mark">AS</span>
+        <span class="brand-name">Ali Shah Safdari</span>
+      </a>
 
-            </section>
-               <section class="about-my-self">
-                <div class="top"> 
-                    <div class="text-container">
-                       <h2 class="first-text">About Myself</h2>
-                       <p class="second-text">
-                        I'm an experienced full-stack web developer with <br class="must-ignor1">
-                        a strong dedication to open-source projects. <br class="must-ignor1">
-                        My skills include Ruby on Rails, React, JavaScript, <br class="must-ignor1"> 
-                        and Node.js. I'm known for clean code, user-friendly <br class="must-ignor1">
-                        designs, problem-solving, effective communication,<br class="must-ignor1">
-                        and leadership. I enjoy mentoring and helping <br class="must-ignor1">
-                        others through code reviews. <br class="must-ignor1">
-                        Let's collaborate on exciting projects!
-                       </p>
-                   </div> 
-                  
+      <nav class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-                    <div class="social-media1">
-                       <h3 class="sub-social-media ">LET’S CONNECT</h3>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm hide-sm" href="https://docs.google.com/document/d/1dKdzmoTmNVOH0bNXbKRHqFNNtKbWiutk0rk9CQ2Hn_Q/edit?usp=sharing" target="_blank" rel="noopener">Résumé</a>
+        <a class="btn btn-primary btn-sm" href="#contact">Let's talk</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
 
-                       <ul class="socail-media-icon1">
-                           <li> <a href="https://github.com/AliShahSafdari" target="_blank">
-                            <img src="./Image/Vector (1).png" alt="github-icon"></a></li>
-                           <li><a href="https://www.linkedin.com/in/alishahsafdari" target="_blank">
-                            <img src="./Image/Linkedin icon.png" alt="linkedin-icon"></a></li>
-                           <li><a href="https://wellfound.com/u/alishah-safdari" target="_blank">
-                            <img src="./Image/Vector (4).png" alt="angellist-icon"></a></li>
-                           <li><a href="https://twitter.com/AlishahSafdari" target="_blank">
-                            <img src="./Image/Vector.png" alt="twitter-icon"></a></li>
-                           <li><a href="https://medium.com/@alishahsafdari905" target="_blank">
-                            <img src="./Image/Vector (3).png" alt="Medium-icon"></a></li>
-                       </ul>
-                   </div> 
-                    <div>
-                       <a href="https://docs.google.com/document/d/1dKdzmoTmNVOH0bNXbKRHqFNNtKbWiutk0rk9CQ2Hn_Q/edit?usp=sharing" target="_blank" 
-                       class="normal-button">Get my resume</a>
-                   </div>
-               </div> 
-               
-                <div class="list-skills">
-                 <ul class="list-skills-ul">
-                     <li class="list-skills-li list-skills-li-border">
-                        <div class="arrows">
-                            Languages   
-                            <i class="fa-solid fa-chevron-right language-right-chev" style="display: block; visibility: visible;"></i>  
-                            <i class="fa-solid fa-chevron-down" style="display: none; visibility: visible;"></i>
-                        </div>
-                        <ul class="web-top web-top1">
-                            <li class="web-lang">
-                                <img src="Icons/php.svg" alt="Ruby-icon">
-                                <span>PHP</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="Icons/ruby.svg" alt="Ruby-icon">
-                                <span>Ruby</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="Image/Ellipse 1.png" alt="JavaScript-icon">
-                
-                                <span>JavaScript</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="Image/Ellipse 1 (1).png" alt="HTML-icon">
-                                <span>HTML</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="Image/Ellipse 1 (2).png" alt="CSS-icon">
-                                <span>CSS</span>
-                            </li>
-                        </ul>
-                    </li>
-                    <li class="list-skills-li list-skills-li-border">
-                        <div class="arrows" >
-                            Frameworks  
-                            <i class="fa-solid fa-chevron-right language-right-chev" style="display: block; visibility: visible;"></i>  
-                            <i class="fa-solid fa-chevron-down" style="display: none; visibility: visible;"></i>
-                        </div>
-                        <ul class="web-top web-top1">
-                            <li class="web-lang">
-                                <img src="./Icons/react.svg" alt="CSS-icon">
-                                <span>React</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="./Icons/Nodejs.png" alt="JavaScript-icon">
-                                <span>Node.js</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="./Icons/ruby_on_rails.png" alt="HTML-icon">
-                                <span>Rails</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="./Icons/Rspec.png" alt="CSS-icon">
-                                <span>RSpec</span>
-                            </li>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
 
-                            <li class="web-lang">
-                                <img src="./Icons/capybara.png" alt="CSS-icon">
-                                <span>Capybara</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="./Icons/bootstrap.svg" alt="CSS-icon">
-                                <span>BootStrap</span>
-                            </li>
-                        </ul>
-                    </li>
-                    <li class="list-skills-li list-skills-li-border">
-                        <div class="arrows">
-                            Skills   
-                            <i class="fa-solid fa-chevron-right language-right-chev" style="display: block; visibility: visible;"></i>  
-                            <i class="fa-solid fa-chevron-down" style="display: none; visibility: visible;"></i>
-                        </div>
-                        <ul class="web-top web-top1">
-                            <li class="web-lang">
-                                <img src="./Icons/database.png" alt="CSS-icon">
-                                <span>DBMgmt</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="./Icons/version-control.png" alt="github">
-                                <span>Git</span>
-                            </li>
-                            <li class="web-lang">
-                                <img src="Icons/api.png" alt="api">
-                                <span>API</span>
-                            </li>
-                        </ul>
-                    </li> 
-                </ul> 
-               </div>  
-         </section>   
-          <!-- contact form -->
-         <article class="contact-me" id="contact">
-            <h3 class="contact-title">Contact me</h3>
-            <p class="contact-text">If you have an application you are interested in developing, a feature that you
-                need
-                built or a project
-                that needs coding.
-                I’d love to help with it!</p>
-            <div class="form-container">
-                <form action="https://formspree.io/f/moqzkvjg" method="POST">
-                    <input class="first-name" type="text" name="fullname" maxlength="25" minlength="2"
-                        placeholder="Enter your name" required> <br class="must-ignor1">
-                    <input class="first-name" type="email" name="email" placeholder="Enter your email" required><br
-                        class="must-ignor1">
-                    <textarea class="contact-textarea" name="message" id="" required cols="" rows="10"
-                        placeholder="Write your message here..." maxlength="500"></textarea><br class="must-ignor1">
-                    <button class="git-in-touch">Get in touch</button>
-                    <br>
-                    <span class="errors" id="error"></span>
-                </form>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <span class="status-pill">
+            <span class="dot" aria-hidden="true"></span>
+            Open to new roles
+          </span>
+
+          <h1>
+            Hi, I'm Ali Shah.<br />
+            <span class="grad-text">Full-stack developer.</span>
+          </h1>
+
+          <p class="hero-stack">
+            <span>Laravel</span><span>React</span><span>TypeScript</span><span>Flight APIs</span>
+          </p>
+
+          <p class="lead">
+            I build flight booking systems. For the last eighteen months I have worked on
+            Noor Al Majlis Flights: a travel site with live fares from airline APIs.
+            I write the Laravel server and the React + TypeScript front end with one teammate.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              See the flight project
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://docs.google.com/document/d/1dKdzmoTmNVOH0bNXbKRHqFNNtKbWiutk0rk9CQ2Hn_Q/edit?usp=sharing" target="_blank" rel="noopener">Download résumé</a>
+          </div>
+
+          <ul class="socials" aria-label="Social links">
+            <li>
+              <a href="https://github.com/AliShahSafdari" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12.1c0 5.1 3.3 9.4 7.8 11a.9.9 0 0 0 1.2-.9v-3.1c-3.2.7-3.8-1.4-3.8-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C18.6 4.4 19.6 4.7 19.6 4.7c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.6-2.7 5.6-5.3 5.9.4.4.8 1.1.8 2.2v3.3a.9.9 0 0 0 1.2.9c4.5-1.6 7.8-5.9 7.8-11A11.5 11.5 0 0 0 12 .5Z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/alishahsafdari" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 2.9V21H9V9Z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com/AlishahSafdari" target="_blank" rel="noopener" aria-label="X (Twitter)">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.2 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L6.8 3.8H5L17.8 20Z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://medium.com/@alishahsafdari905" target="_blank" rel="noopener" aria-label="Medium">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.4 6.6c0-.3-.1-.6-.3-.8L2.3 3.7V3.4h6l4.7 10.3 4.1-10.3h5.7v.3l-1.5 1.4c-.1.1-.2.3-.2.5v12c0 .2 0 .4.2.5l1.5 1.4v.3h-7.4v-.3l1.5-1.5c.1-.1.1-.3.1-.5V7L12 21.3h-.6L5.7 7v9.4c0 .4.1.8.4 1.1l1.9 2.3v.3H2.4v-.3l1.9-2.3c.3-.3.4-.7.4-1.1V6.6Z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://wellfound.com/u/alishah-safdari" target="_blank" rel="noopener" aria-label="Wellfound">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.5 6.6-4.1 9h-1.2l-1.9-4-1 4H7L4.9 8.6h1.4l1.5 6.8 1-3.7-.6-3.1h1.3l1.6 4 1.4-4h1.4l-1.5 6.8 2-6.8h1.1Z" /></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-panel reveal" data-delay="1">
+          <div class="code-card">
+            <div class="code-card-bar">
+              <span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+              <span class="code-file">flight-search.ts</span>
             </div>
-        </article> 
-        </main>
-        
+            <pre class="code-body" aria-label="Code sample"><code><span class="c-key">export async function</span> <span class="c-fn">searchFlights</span>(
+  <span class="c-var">route</span>: <span class="c-cls">Route</span>,
+  <span class="c-var">date</span>: <span class="c-cls">string</span>,
+): <span class="c-cls">Promise</span>&lt;<span class="c-cls">Flight</span>[]&gt; {
+  <span class="c-key">const</span> <span class="c-var">res</span> = <span class="c-key">await</span> <span class="c-fn">fetch</span>(
+    <span class="c-str">`/api/flights?from=${route.from}`</span> +
+    <span class="c-str">`&to=${route.to}&date=${date}`</span>,
+  );
+  <span class="c-key">if</span> (!<span class="c-var">res</span>.<span class="c-var">ok</span>) <span class="c-key">throw new</span> <span class="c-cls">Error</span>(<span class="c-str">'Search failed'</span>);
+  <span class="c-key">return</span> <span class="c-var">res</span>.<span class="c-fn">json</span>();
+}</code></pre>
+            <div class="code-card-foot">
+              <span class="chip">TypeScript</span>
+              <span class="chip">Laravel</span>
+              <span class="chip">Flight API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Laravel</span><span>React</span><span>TypeScript</span><span>PHP</span><span>JavaScript</span><span>REST APIs</span><span>Database design</span><span>Git</span><span>HTML</span><span>CSS</span>
+          <span>Laravel</span><span>React</span><span>TypeScript</span><span>PHP</span><span>JavaScript</span><span>REST APIs</span><span>Database design</span><span>Git</span><span>HTML</span><span>CSS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About me</p>
+          <h2 class="section-title">One hard project, done well.</h2>
+        </div>
+
+        <div class="about-body reveal" data-delay="1">
+          <p>
+            I'm a full-stack developer. My main work is Noor Al Majlis Flights,
+            a flight search and booking site for a travel agency. I have worked
+            on it for eighteen months, with one teammate.
+          </p>
+          <p>
+            I build the server in Laravel and the front end in React and TypeScript.
+            I also connect the airline APIs: search, fares, availability and the booking
+            request. We share the code with Git and review each other's work.
+          </p>
+          <p>
+            Before that I built smaller apps with Ruby on Rails and React. They
+            taught me a lot, but the flight project is where I do my best work.
+          </p>
+
+          <dl class="stats">
+            <div>
+              <dt>Months on Noor Al Majlis</dt>
+              <dd><span class="count" data-count="18">18</span></dd>
+            </div>
+            <div>
+              <dt>Developers in the team</dt>
+              <dd><span class="count" data-count="2">2</span></dd>
+            </div>
+            <div>
+              <dt>Public repositories</dt>
+              <dd><span class="count" data-count="86">86</span>+</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2 class="section-title">My main project</h2>
+          </div>
+          <p class="section-note">
+            My main project. Eighteen months of work in a team of two,
+            built with Laravel, React and TypeScript.
+          </p>
+        </div>
+
+        <div id="featuredProject"></div>
+
+        <div class="other-head reveal">
+          <h3>Other work</h3>
+          <p>Smaller projects from earlier. I list them for context, not as my best work.</p>
+        </div>
+
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Toolbox</p>
+            <h2 class="section-title">Laravel, React and TypeScript</h2>
+          </div>
+          <p class="section-note">Laravel on the server, React and TypeScript in the browser.</p>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card reveal is-core">
+            <h3>Laravel and PHP</h3>
+            <ul class="skill-list">
+              <li><span class="letter">L</span>Laravel</li>
+              <li><img src="./Icons/php.svg" alt="" loading="lazy" />PHP</li>
+              <li><img src="./Icons/database.png" alt="" loading="lazy" />Database design</li>
+              <li><img src="./Icons/api.png" alt="" loading="lazy" />REST APIs</li>
+              <li><span class="letter">FA</span>Flight supplier APIs</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal is-core" data-delay="1">
+            <h3>React and TypeScript</h3>
+            <ul class="skill-list">
+              <li><img src="./Icons/react.svg" alt="" loading="lazy" />React</li>
+              <li><span class="letter">TS</span>TypeScript</li>
+              <li><span class="letter">JS</span>JavaScript</li>
+              <li><img src="./Icons/html.svg" alt="" loading="lazy" />HTML</li>
+              <li><img src="./Icons/css.svg" alt="" loading="lazy" />CSS</li>
+              <li><img src="./Icons/bootstrap.svg" alt="" loading="lazy" />Bootstrap</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-delay="2">
+            <h3>Team and process</h3>
+            <ul class="skill-list">
+              <li><img src="./Icons/version-control.png" alt="" loading="lazy" />Git and GitHub</li>
+              <li><span class="letter">CR</span>Code review</li>
+              <li><span class="letter">TM</span>Team work</li>
+              <li><span class="letter">T</span>Testing and debugging</li>
+              <li><span class="letter">AP</span>API integration</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="also reveal">
+          <span class="also-label">I also worked with</span>
+          <ul class="also-list">
+            <li>Ruby on Rails</li>
+            <li>Redux</li>
+            <li>RSpec</li>
+            <li>Capybara</li>
+            <li>Node.js</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Have a project in mind?</h2>
+          <p class="section-note">
+            Tell me what you want to build. I can help with a new app,
+            a feature, or a codebase that needs fixing.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:alishahsafdari905@gmail.com">alishahsafdari905@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/alishahsafdari" target="_blank" rel="noopener">/in/alishahsafdari</a>
+            </li>
+            <li>
+              <span class="contact-label">Location</span>
+              <span>Remote, worldwide</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-card reveal" data-delay="1" action="https://formspree.io/f/moqzkvjg" method="POST" novalidate>
+          <div class="field">
+            <label for="fullname">Your name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Jane Doe" maxlength="25" minlength="2" autocomplete="name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="jane@company.com" autocomplete="email" required />
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea…" maxlength="500" required></textarea>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">Send message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Ali Shah Safdari. Built with HTML, CSS and JavaScript.</p>
+      <div class="footer-links">
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/AliShahSafdari" target="_blank" rel="noopener">GitHub</a>
+        <a href="#top">Back to top</a>
+      </div>
     </div>
+  </footer>
 
-    <div class="popup">
+  <!-- Project detail dialog -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="document">
+      <button class="modal-close" type="button" data-close aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </button>
+      <img class="modal-image" id="modalImage" src="" alt="" />
+      <div class="modal-body">
+        <p class="eyebrow" id="modalMeta"></p>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-text" id="modalText"></p>
+        <ul class="tag-row" id="modalTags"></ul>
+        <div class="modal-actions">
+          <a class="btn btn-primary" id="modalLive" target="_blank" rel="noopener">See live site</a>
+          <a class="btn btn-ghost" id="modalSource" target="_blank" rel="noopener">See source</a>
+        </div>
+      </div>
     </div>
+  </div>
 
-    <div class="over"></div>
-
-    <script src="script.js"></script>
-    <script src="about.js"></script>
-
+  <script src="script.js"></script>
 </body>
-
 </html>

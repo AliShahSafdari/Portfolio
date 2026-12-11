@@ -1,268 +1,379 @@
-const cardSection = document.getElementById('portfolio');
-window.addEventListener('resize', () => {
-  const screenWidth = window.innerWidth;
+/* Ali Shah Safdari — portfolio behaviour */
 
-  if (screenWidth >= 768) {
-    document.getElementById('mySidebar').classList.remove('sidebar');
-    document.getElementById('mySidebar').classList.add('menu-lists');
-  }
-});
-
-function openNav() {
-  document.getElementById('mySidebar').classList.add('sidebar');
-  document.getElementById('mySidebar').classList.remove('menu-lists');
-}
-
-function closeNav() {
-  document.getElementById('mySidebar').classList.remove('sidebar');
-  document.getElementById('mySidebar').classList.add('menu-lists');
-}
-openNav();
-closeNav();
 const projects = [
   {
-    id: 'Project1',
-    title: 'Budget-App',
-    title1: 'Budget-App',
-    company: 'Microverse',
-    company1: 'Microverse',
-    icon: './Image/Counter.png',
-    specialization: 'Full Stack Dev',
-    specialization1: 'Full Stack Dev',
+    id: 'flights',
+    title: 'Noor Al Majlis Flights',
+    year: '2026',
+    role: 'Full-stack developer',
+    featured: true,
+    summary: 'A flight search and booking site for a travel agency, with live fares from airline APIs.',
+    description:
+      'Noor Al Majlis is a travel site with a flight booking flow. Travellers choose a route and date, compare fares from several airlines, and pick a flight. I work on the Laravel server and the React and TypeScript front end. I also built the flight API integration: it searches suppliers, reads fares and availability, and sends the booking back to the supplier.',
+    tags: ['Laravel', 'React', 'TypeScript', 'Flight API'],
+    facts: [
+      ['Role', 'Full-stack developer'],
+      ['Team', '2 developers'],
+      ['Time', '18 months'],
+      ['Stack', 'Laravel, React, TypeScript'],
+    ],
+    points: [
+      'React and TypeScript front end for flight search: route, dates and passenger count.',
+      'Laravel server that calls airline APIs and returns fares and availability.',
+      'Flight API integration: request mapping, error handling and the booking flow.',
+      'Shared Git flow and code review with my teammate.',
+    ],
+    image: './Image/flights.png',
+    live: 'https://almajlistrv.com/flights/home',
+    source: '',
+  },
+  {
+    id: 'budget-app',
+    title: 'Budget App',
     year: '2023',
-    year1: '2023',
-    description: 'Budtet-app is a mobile web application <br class="must-ignor"> and it is used for budget management.<br class="must-ignor">user login is required.',
-    description1: 'Budget App is an Application that helps <br class="must-ignor"> you to manage your budget and keep  <br class="must-ignor">track of your expenses.',
-    technologies: {
-      tech1: 'html',
-      tech2: 'css',
-      tech3: 'javaScript',
-      tech4: 'ReactRedux',
-    },
-    details: 'See project',
-    imageMobile: './Image/newBudgetcomputer.png',
-    imageDesktop: './Image/newBudgetcomputer.png',
+    role: 'Full-stack developer',
+    summary: 'A mobile-first web app for tracking a budget, with user accounts and category totals.',
+    description:
+      'Budget App helps you plan spending and see where the money goes. Users sign in, add categories and expenses, and see totals for each month. Built with Ruby on Rails on the server and a responsive mobile layout.',
+    tags: ['Rails', 'JavaScript', 'HTML', 'CSS'],
+    image: './Image/newBudgetcomputer.png',
     live: 'https://budget-app-ax9d.onrender.com/',
     source: 'https://github.com/AliShahSafdari/budget-app',
   },
   {
-    id: 'Project2',
+    id: 'weather-hub',
     title: 'WeatherHub',
-    title1: 'WeatherHub',
-    company: 'Microvers',
-    company1: 'Microvers',
-    icon: './Image/Counter.png',
-    specialization: 'Back End Dev',
-    specialization1: 'Back End Dev',
     year: '2023',
-    year1: '2023',
-    description: 'The WeatherHub shows the waeather<br class="must-ignor">in Major cities and user <br class="must-ignor"> will know these cities weather.',
-    description1: 'WeatherHub is your go-to source <br class="must-ignor"> for real-time weather updates <br class="must-ignor">in major cities. Stay informed<br class="must-ignor"> about weather conditions in your favorite destinations.',
-    technologies: {
-      tech1: 'HTML',
-      techE: 'ReactRedux',
-      tech2: 'CSS',
-      tech3: 'JavaScript',
-    },
-    details: 'See project',
-    imageMobile: './Image/WheaterHub.png',
-    imageDesktop: './Image/WheaterHub.png',
+    role: 'Front-end developer',
+    summary: 'Live weather for major cities, with a clean search and detail view.',
+    description:
+      'WeatherHub shows current conditions in major cities. It reads data from a weather API and shows temperature, wind and humidity in a layout that stays readable on a phone.',
+    tags: ['React', 'Redux', 'JavaScript', 'CSS'],
+    image: './Image/WheaterHub.png',
     live: 'https://weather-1glk.onrender.com/',
     source: 'https://github.com/AliShahSafdari/weather',
   },
   {
-    id: 'Project3',
+    id: 'shopping',
     title: 'Shopping',
-    title1: 'Shopping',
-    company: 'SelfEmployed',
-    company1: 'SelfEmployed',
-    icon: './Image/Counter.png',
-    specialization: 'Front End Dev',
-    specialization1: 'Front End Dev',
     year: '2023',
-    year1: '2023',
-    description: 'Shopping is a web application <br class="must-ignor">use API to get the data;no accounts or <br class="must-ignor">sign-ups required.',
-    description1: 'Enjoy hassle-free browsing, <br class="must-ignor">effortless selection, and secure transactions.<br class="must-ignor"> Discover a wide range of products, <br class="must-ignor">from fashion and electronics to home essentials.<br class="must-ignor"> Your one-stop shop for convenience and quality.',
-    technologies: {
-      tech1: 'html',
-      tech2: 'css',
-      tech3: 'javaScript',
-    },
-    details: 'See project',
-    imageMobile: './Image/shopping.png',
-    imageDesktop: './Image/shopping.png',
+    role: 'Front-end developer',
+    summary: 'A store front that reads product data from an API. No account needed.',
+    description:
+      'A shopping app that loads products from a public API. Shoppers browse by category, view details and fill a cart. There is no sign-up, so the first visit is the useful one.',
+    tags: ['JavaScript', 'HTML', 'CSS'],
+    image: './Image/shopping.png',
     live: 'https://fakeshop.onrender.com/',
     source: 'https://github.com/AliShahSafdari/shop-api',
   },
   {
-    id: 'Project4',
-    title: 'Book<br>Store',
-    title1: 'BookStore',
-    company: 'Microverse',
-    company1: 'Microverse',
-    icon: './Image/Counter.png',
-    specialization: 'Front End Dev',
-    specialization1: 'Front End Dev',
+    id: 'bookstore',
+    title: 'BookStore',
     year: '2023',
-    year1: '2023',
-    description: "BookStor is a React-powered web application that reimagines the way you engage with books. With an intricate system driven by Redux,",
-    description1: " we've added logic for managing your book collection, and we've also infused the platform with a dash of style.",
-    technologies: {
-      tech1: 'html',
-      tech2: 'css',
-      tech3: 'javaScript',
-    },
-    details: 'See project',
-    imageMobile: './Image/bookstore.png',
-    imageDesktop: './Image/bookstore.png',
+    role: 'Front-end developer',
+    summary: 'A React and Redux app to browse a book list and keep your own collection.',
+    description:
+      'BookStore is a React app with Redux state. You can browse books, add one to your list and remove it again. The state changes stay in sync across every view.',
+    tags: ['React', 'Redux', 'JavaScript', 'CSS'],
+    image: './Image/bookstore.png',
     live: 'https://bookstore-vcok.onrender.com/',
     source: 'https://github.com/AliShahSafdari/bookstore',
   },
 ];
 
-let count = 1;
-projects.forEach((project) => {
-  const isEven = count % 2 === 0;
-  count += 1;
-  const cardDiv = document.createElement('div');
-  cardDiv.innerHTML = `<div class="works-container ${isEven ? 'even' : 'odd'}">
-    <img src="${project.imageMobile}" alt="Tonic-image" class="works-container-image must-ignor1">
-    <img src="${project.imageDesktop}" alt="Nature-image" class="works-container-image must-ignor2">
+const grid = document.getElementById('projectGrid');
+const featuredWrap = document.getElementById('featuredProject');
 
-   <div class="wapper-90">
-       <div class="primarytext1">
-           <h2 class="primarytext-title must-ignor1 ">${project.title}</h2>
-           <h2 class="primarytext-title must-ignor2 ">${project.title1}</h2>
-           <div class="frame">
-               <span class="canopy must-ignor1">${project.company}</span>
-               <span class="canopy must-ignor2">${project.company1}</span>
-               <img src="${project.icon}" alt="circle-icon">
-               <span class="num-text must-ignor1">${project.specialization}</span>
-               <span class="num-text must-ignor2">${project.specialization1}</span>
-               <img src="${project.icon}" alt="circle-icon">
-               <span class="num-text must-ignor1 ">${project.year}</span>
-               <span class="num-text must-ignor2">${project.year}</span>
-           </div>
-       </div>
+/* ---------- Render project cards ---------- */
 
-       <p class="works-container-text">${project.description}</p>
+function tagList(tags) {
+  return `<ul class="tag-row">${tags.map((t) => `<li class="tag">${t}</li>`).join('')}</ul>`;
+}
 
-       <ul class="primarytext3">
-           <li class="lang">${project.technologies.tech1}</li>
-           <li class="lang">${project.technologies.tech2}</li>
-           <li class="lang ">${project.technologies.tech3}</li>
-           <li class="lang" style="display: ${project.technologies.tech4 ? 'inlin-block' : 'none'}">
-                ${project.technologies.tech4}
-            </li>
-       </ul>
+const featured = projects.find((p) => p.featured);
+const others = projects.filter((p) => !p.featured);
 
-       <div class="primarytext4">
-           <button class="project" id =${project.id}>${project.details}</button>
-       </div>
-   </div>
-   
-</div>`;
-  cardSection.append(cardDiv);
+function renderFeatured(project) {
+  if (!project || !featuredWrap) return;
+
+  featuredWrap.innerHTML = `
+    <article class="featured reveal">
+      <div class="featured-media">
+        <img src="${project.image}" alt="${project.title} screenshot" loading="eager" decoding="async" />
+      </div>
+      <div class="featured-body">
+        <span class="featured-badge">Live · ${project.year}</span>
+        <h3 class="featured-title">${project.title}</h3>
+        <p class="featured-lead">${project.summary}</p>
+        <dl class="facts">
+          ${project.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}
+        </dl>
+        <ul class="featured-points">
+          ${project.points.map((p) => `<li>${p}</li>`).join('')}
+        </ul>
+        <div class="featured-foot">
+          <a class="btn btn-primary" href="${project.live}" target="_blank" rel="noopener">
+            Visit the site
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+          ${tagList(project.tags)}
+        </div>
+      </div>
+    </article>`;
+}
+
+function renderProjects() {
+  grid.innerHTML = others
+    .map(
+      (p) => `
+    <article class="project-card reveal" data-tags="${p.tags.join(',')}">
+      <div class="project-media">
+        <img src="${p.image}" alt="${p.title} preview" loading="lazy" decoding="async" />
+      </div>
+      <div class="project-body">
+        <p class="project-year">${p.year} · ${p.role}</p>
+        <h3 class="project-title">${p.title}</h3>
+        <p class="project-desc">${p.summary}</p>
+        ${tagList(p.tags)}
+        <div class="project-foot">
+          <button class="link-btn" type="button" data-project="${p.id}">
+            Case study
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </button>
+          <a class="link-muted" href="${p.live}" target="_blank" rel="noopener">Live site</a>
+        </div>
+      </div>
+    </article>`,
+    )
+    .join('');
+
+  observeReveals();
+}
+
+/* ---------- Project modal ---------- */
+
+const modal = document.getElementById('projectModal');
+const modalTitle = document.getElementById('modalTitle');
+const modalMeta = document.getElementById('modalMeta');
+const modalText = document.getElementById('modalText');
+const modalTags = document.getElementById('modalTags');
+const modalImage = document.getElementById('modalImage');
+const modalLive = document.getElementById('modalLive');
+const modalSource = document.getElementById('modalSource');
+let lastFocus = null;
+
+function openModal(project) {
+  lastFocus = document.activeElement;
+  modalTitle.textContent = project.title;
+  modalMeta.textContent = `${project.role} · ${project.year}`;
+  modalText.textContent = project.description;
+  modalTags.innerHTML = project.tags.map((t) => `<li class="tag">${t}</li>`).join('');
+  modalImage.src = project.image;
+  modalImage.alt = `${project.title} screenshot`;
+  modalLive.href = project.live;
+  if (project.source) {
+    modalSource.href = project.source;
+    modalSource.hidden = false;
+  } else {
+    modalSource.hidden = true;
+  }
+
+  modal.hidden = false;
+  document.body.classList.add('no-scroll');
+  modal.querySelector('.modal-close').focus();
+}
+
+function closeModal() {
+  modal.hidden = true;
+  document.body.classList.remove('no-scroll');
+  if (lastFocus) lastFocus.focus();
+}
+
+grid.addEventListener('click', (event) => {
+  const trigger = event.target.closest('[data-project]');
+  if (!trigger) return;
+  const project = projects.find((p) => p.id === trigger.dataset.project);
+  if (project) openModal(project);
 });
 
-const seeproject = document.querySelectorAll('.project');
-const overlay = document.getElementById('overCover');
-const popup = document.querySelector('.popup');
-const over = document.querySelector('.over');
-seeproject.forEach((p) => p.addEventListener('click', (p) => {
-  const { id } = p.target;
-  const pop = projects.find((p) => p.id === id);
-  popup.innerHTML = `
-  <div class="titles">
-    <div class="tile">
-      <h2 class="primarytext-title must-ignor1">${pop.title}</h2>
-      <h2 class="primarytext-title must-ignor2">${pop.title1}</h2>
-      <button class="close">&times;</button>
-    </div>
-    <ul class="social-icons10">
-      <li class="cano must-ignor1">${pop.company}</li>
-      <li class="cano must-ignor2">${pop.company1}</li>
-      <li class="must-ignor1" ><img src="${pop.icon}" alt="dot">&nbsp; ${pop.specialization}</li>
-      <li class="must-ignor2" ><img src="${pop.icon}" alt="dot">&nbsp; ${pop.specialization}</li>
-      <li class="must-ignor1" ><img src="${pop.icon}" alt="dot">&nbsp; ${pop.year}</li>
-      <li class="must-ignor2" ><img src="${pop.icon}" alt="dot">&nbsp; ${pop.year}</li>
-    </ul>
-  
-    <img src="${pop.imageMobile}" alt="Tonic-image" class="imageMobile must-ignor1">
-    <img src="${pop.imageDesktop}" alt="Nature-image" class="imageDesktop must-ignor2">
-    <div class="explain">
-      <p class="tonic-text">
-        ${pop.description1} 
-        <br class="must-ignor2">
-        ${pop.description1} 
-      </p>
-    <ul class="primarytext33 techno">
-      <li>${pop.technologies.tech1}</li>
-      <li>${pop.technologies.tech2}</li>
-      <li>${pop.technologies.tech3}</li>
-      <li style="display: ${pop.technologies.tech4 ? 'inlin-block' : 'none'}">
-      ${pop.technologies.tech4}
-      </li>
-    </ul>
-    <hr class="invisable">
-    <div class="btns">
-      <button type="button" id="live" class="but">See live &nbsp; &nbsp;
-        <img src="./Image/live.png" alt="live">
-      </button>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
-      <button type="button" id="source" class="but">See source &nbsp; &nbsp;
-        <img src="./Image/github.svg" alt="source">
-      </button>
-    </div>
- </div>`;
+modal.addEventListener('click', (event) => {
+  if (event.target.hasAttribute('data-close')) closeModal();
+});
 
-  const live = document.getElementById('live');
-  const source = document.getElementById('source');
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && !modal.hidden) closeModal();
+});
 
-  live.addEventListener('click', () => {
-    window.open(pop.live, '_blank');
-  });
+// Keep keyboard focus inside the dialog while it is open.
+modal.addEventListener('keydown', (event) => {
+  if (event.key !== 'Tab') return;
+  const focusable = modal.querySelectorAll('a[href], button:not([disabled])');
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus();
+  }
+});
 
-  source.addEventListener('click', () => {
-    window.open(pop.source, '_blank');
-  });
+/* ---------- Header state ---------- */
 
-  overlay.classList.toggle('active');
-  popup.classList.toggle('active');
-  over.classList.toggle('active');
+const header = document.getElementById('siteHeader');
+const navToggle = document.getElementById('navToggle');
+const mobileMenu = document.getElementById('mobileMenu');
 
-  const close = document.querySelector('.close');
+window.addEventListener(
+  'scroll',
+  () => {
+    header.classList.toggle('is-scrolled', window.scrollY > 24);
+  },
+  { passive: true },
+);
 
-  close.addEventListener('click', () => {
-    popup.classList.remove('active');
-    over.classList.remove('active');
-    overlay.classList.remove('active');
-  });
-}));
+navToggle.addEventListener('click', () => {
+  const open = navToggle.getAttribute('aria-expanded') === 'true';
+  navToggle.setAttribute('aria-expanded', String(!open));
+  navToggle.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
+  mobileMenu.classList.toggle('is-open', !open);
+  header.classList.toggle('menu-open', !open);
+});
 
-const form = document.querySelector('form');
-const nameInput = document.querySelector('input[name="fullname"]');
-const emailInput = document.querySelector('input[name="email"]');
-const messageInput = document.querySelector('textarea[name="message"]');
-const errorMessage = document.getElementById('error');
+mobileMenu.addEventListener('click', (event) => {
+  if (!event.target.matches('a')) return;
+  mobileMenu.classList.remove('is-open');
+  header.classList.remove('menu-open');
+  navToggle.setAttribute('aria-expanded', 'false');
+});
+
+/* ---------- Active nav link ---------- */
+
+const sections = [...document.querySelectorAll('main section[id]')];
+const navLinks = [...document.querySelectorAll('.nav a')];
+
+if ('IntersectionObserver' in window) {
+  const spy = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach((link) =>
+          link.classList.toggle('is-active', link.getAttribute('href') === `#${entry.target.id}`),
+        );
+      });
+    },
+    { rootMargin: '-45% 0px -50% 0px' },
+  );
+  sections.forEach((section) => spy.observe(section));
+}
+
+/* ---------- Reveal on scroll ---------- */
+
+let revealObserver = null;
+
+function observeReveals() {
+  const items = document.querySelectorAll('.reveal:not(.is-visible)');
+
+  if (!('IntersectionObserver' in window)) {
+    items.forEach((el) => el.classList.add('is-visible'));
+    return;
+  }
+
+  if (!revealObserver) {
+    revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.12 },
+    );
+  }
+
+  items.forEach((el) => revealObserver.observe(el));
+}
+
+/* ---------- Count-up numbers ---------- */
+
+const counters = document.querySelectorAll('.count');
+
+if (counters.length) {
+  const runCount = (el) => {
+    const target = Number(el.dataset.count);
+    const start = performance.now();
+    const tick = (now) => {
+      const p = Math.min((now - start) / 900, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const countObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          runCount(entry.target);
+          countObserver.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.6 },
+    );
+    counters.forEach((el) => countObserver.observe(el));
+  }
+}
+
+/* ---------- Contact form ---------- */
+
+const form = document.querySelector('.contact-card');
+const status = document.getElementById('formStatus');
 
 form.addEventListener('submit', (event) => {
-  const errorMessages = [];
-  if (nameInput.value.trim() === '') {
-    errorMessages.push('Name field is required');
-  } else if (emailInput.value.trim() === '') {
-    errorMessages.push('Email field is required');
-  } else if (emailInput.value !== emailInput.value.toLowerCase()) {
-    errorMessages.push('Email must be in lowercase');
-  } else if (messageInput.value.trim() === '') {
-    errorMessages.push('Message field is required');
+  const name = form.fullname;
+  const email = form.email;
+  const message = form.message;
+  const errors = [];
+
+  [name, email, message].forEach((field) => field.setAttribute('aria-invalid', 'false'));
+
+  if (name.value.trim().length < 2) {
+    errors.push('Please enter your name.');
+    name.setAttribute('aria-invalid', 'true');
   }
-  if (errorMessages.length > 0) {
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+    errors.push('Please enter a valid email address.');
+    email.setAttribute('aria-invalid', 'true');
+  }
+
+  if (message.value.trim().length < 10) {
+    errors.push('Please write a message of at least 10 characters.');
+    message.setAttribute('aria-invalid', 'true');
+  }
+
+  status.classList.remove('is-ok');
+
+  if (errors.length) {
     event.preventDefault();
-    errorMessage.textContent = errorMessages.join('. ');
-  } else {
-    errorMessage.textContent = '';
+    status.textContent = errors.join(' ');
+    return;
   }
+
+  name.value = name.value.trim();
+  email.value = email.value.trim().toLowerCase();
+  message.value = message.value.trim();
+  status.textContent = 'Sending…';
+  status.classList.add('is-ok');
 });
 
+/* ---------- Footer year ---------- */
 
+document.getElementById('year').textContent = String(new Date().getFullYear());
+
+renderFeatured(featured);
+renderProjects();
